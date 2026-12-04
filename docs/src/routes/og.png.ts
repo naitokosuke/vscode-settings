@@ -1,7 +1,7 @@
 import { OgImageResponse } from "void/image";
 import { card, FONT_FAMILY } from "../og/card.ts";
-import italic from "../og/texgyreheros-italic.woff2?inline";
-import regular from "../og/texgyreheros-regular.woff2?inline";
+import italic from "../og/vscode-settings-og-italic.woff2?inline";
+import regular from "../og/vscode-settings-og-regular.woff2?inline";
 
 /** `?inline` yields a base64 data URL; Browser Run wants the raw bytes. */
 const bytes = (dataUrl: string) =>

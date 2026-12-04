@@ -1,18 +1,25 @@
 import { html } from "void/html";
 
-/** TeX Gyre Heros: a Helvetica design, subset to the glyphs the card uses. */
-export const FONT_FAMILY = "TeX Gyre Heros";
+/**
+ * "VscodeSettingsOG" is TeX Gyre Heros (a Helvetica design, GUST Font License),
+ * subset to the glyphs below and renamed as the license requests for modified versions.
+ */
+export const FONT_FAMILY = "VscodeSettingsOG";
+
+const line = "position: absolute; left: 80px; margin: 0; line-height: 1; white-space: nowrap";
 
 export const card = html`<div
-  style="height: 100%; padding-left: 80px; display: flex; flex-direction: column; justify-content: center; background: #0a0a0a; color: #ffffff; font-kerning: normal"
+  style="position: relative; height: 100%; background: #0a0a0a; color: #ffffff; font-kerning: normal"
 >
-  <p style="margin: 0; font-size: 47px; line-height: 1; letter-spacing: 0.6px; color: #7a7a7a">
+  <p style="${line}; top: 174px; font-size: 45px; letter-spacing: 1.67px; color: #7a7a7a">
     naitokosuke /
   </p>
-  <h1 style="margin: 9px 0 0; font-size: 141px; font-weight: 400; line-height: 1">
+  <h1 style="${line}; top: 229px; font-size: 137px; font-weight: 400; letter-spacing: 1.9px">
     vscode-settings
   </h1>
-  <p style="margin: 43px 0 0; font-size: 42px; line-height: 1; font-style: italic; color: #8a8a8a">
+  <p
+    style="${line}; top: 413px; font-size: 42px; letter-spacing: 0.24px; font-style: italic; color: #8a8a8a"
+  >
     Every setting, documented.
   </p>
 </div>`;
