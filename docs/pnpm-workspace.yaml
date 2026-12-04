@@ -5,15 +5,19 @@ allowBuilds:
   workerd: true
 catalog:
   vite: npm:@voidzero-dev/vite-plus-core@latest
-  vitest: npm:@voidzero-dev/vite-plus-test@latest
   vite-plus: latest
+minimumReleaseAgeExclude:
+  - "@void/vue@1.13.1"
+  - "@void/deploy-cloudflare@1.13.1"
+  - "@void/deploy-core@1.13.1"
+  - "@void/edge@1.13.1"
+  - "@void/isr@1.13.1"
+  - "@void/platform@1.13.1"
+  - void@1.13.1
 overrides:
   vite: "catalog:"
-  vitest: "catalog:"
 peerDependencyRules:
   allowAny:
     - vite
-    - vitest
   allowedVersions:
     vite: "*"
-    vitest: "*"
