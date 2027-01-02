@@ -10,13 +10,13 @@
     "deploy": "vp exec void deploy"
   },
   "dependencies": {
-    "@void/vue": "^1.20.1"
+    "@void/vue": "^1.22.0"
   },
   "devDependencies": {
     "typescript": "~7.1.2",
     "vite": "catalog:",
     "vite-plus": "catalog:",
-    "void": "^1.20.1",
+    "void": "^1.22.0",
     "vue": "^3.5.48"
   },
   "packageManager": "pnpm@12.31.0"
